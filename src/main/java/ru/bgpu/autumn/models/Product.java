@@ -57,4 +57,6 @@ public class Product {
     public void setMovements(List<MovementRecord> movements) {
         this.movements = movements;
     }
+
+
 }
